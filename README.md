@@ -1,4 +1,4 @@
-# Minesweeper — README
+# Minesweeper
 
 Project summary
 A compact command-line Minesweeper implementation in Java (Maven). The code separates game logic, UI, and input handling and includes unit tests.
